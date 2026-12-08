@@ -1,0 +1,36 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Tue Dec  8 23:16:17 2026
+[*]
+[dumpfile] "/home/luca/Desktop/Projs/vivado/ghdl/cam/wav.vcd"
+[dumpfile_mtime] "Tue Dec  8 23:15:00 2026"
+[dumpfile_size] 12503
+[savefile] "/home/luca/Desktop/Projs/vivado/ghdl/cam/wave.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-25.192652 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 213
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 158
+@200
+-timing
+@28
+tb_cam.clk
+tb_cam.rst
+@200
+-
+-control
+@28
+tb_cam.wr_en
+tb_cam.data_in[2:0]
+@22
+tb_cam.key_in[15:0]
+@200
+-
+-outputs
+@28
+tb_cam.data_out[2:0]
+[pattern_trace] 1
+[pattern_trace] 0

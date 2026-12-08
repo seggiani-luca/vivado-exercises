@@ -1,0 +1,58 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Tue Dec  8 19:58:52 2026
+[*]
+[dumpfile] "/home/luca/Desktop/Projs/vivado/ghdl/hw_fifo/wav.vcd"
+[dumpfile_mtime] "Tue Dec  8 19:56:00 2026"
+[dumpfile_size] 191279
+[savefile] "/home/luca/Desktop/Projs/vivado/ghdl/hw_fifo/wave.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-27.457996 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_hw_fifo.
+[treeopen] tb_hw_fifo.dut.
+[sst_width] 213
+[signals_width] 126
+[sst_expanded] 1
+[sst_vpaned_height] 158
+@200
+-timing
+@28
+tb_hw_fifo.clk
+tb_hw_fifo.rst
+tb_hw_fifo.reader_done
+tb_hw_fifo.writer_done
+@200
+-
+-control
+@28
+tb_hw_fifo.wr
+tb_hw_fifo.rd
+@200
+-
+-state
+@28
+tb_hw_fifo.empty
+tb_hw_fifo.full
+@200
+-
+-buffers
+@22
+tb_hw_fifo.r_data[15:0]
+tb_hw_fifo.w_data[15:0]
+@200
+-
+-internal
+@420
+tb_hw_fifo.dut.front
+tb_hw_fifo.dut.rear
+@28
+tb_hw_fifo.dut.r_addr[2:0]
+@29
+tb_hw_fifo.dut.w_addr[2:0]
+@28
+tb_hw_fifo.dut.w_addr[2:0]
+tb_hw_fifo.dut.w_enb
+[pattern_trace] 1
+[pattern_trace] 0

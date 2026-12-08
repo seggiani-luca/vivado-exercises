@@ -1,0 +1,14 @@
+v 4
+file . "src/hw_fifo.vhd" "88fe775681267ebce55aa67f41dbeddd9bc29974" "20261208201015.405":
+  entity hw_fifo at 1( 0) + 0 on 283;
+  architecture fsmd of hw_fifo at 20( 408) + 0 on 284;
+file . "src/reg_file.vhd" "80bff5dddf052b5e584678810d68d9bd25bff070" "20261208201015.392":
+  entity reg at 1( 0) + 0 on 277;
+  architecture behavioral of reg at 16( 304) + 0 on 278;
+  entity decode at 40( 785) + 0 on 279;
+  architecture behavioral of decode at 56( 1114) + 0 on 280;
+  entity reg_file at 68( 1345) + 0 on 281;
+  architecture structural of reg_file at 86( 1801) + 0 on 282;
+file . "tst/tb_hw_fifo.vhd" "afd814c6857cca71a33a3d240a394d29bf5368dd" "20261208201015.418":
+  entity tb_hw_fifo at 1( 0) + 0 on 285;
+  architecture behavioral of tb_hw_fifo at 9( 132) + 0 on 286;
